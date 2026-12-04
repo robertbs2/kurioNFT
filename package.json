@@ -1,12 +1,12 @@
 {
-  "name": "nyxa-nft-marketplace",
+  "name": "kurio-nft-marketplace",
   "version": "1.0.0",
   "description": "Marketplace de NFTs com React, TanStack Router/Query, MSW e Socket.IO",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && node ./node_modules/vite/bin/vite.js build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
     "lint": "eslint .",
     "test:e2e": "playwright test",
     "test:e2e:desktop": "playwright test --project=desktop",
