@@ -13,7 +13,7 @@
 
 Marketplace de arte digital com catálogo, favoritos, carrinho, checkout e conta do colecionador. Preços e estoque mudam em tempo real pelo Socket.IO, e a compra continua correta mesmo com rede lenta, resposta perdida ou clique repetido.
 
-🔗 **Demo:** [nyxa-nft-marketplace.vercel.app](           )
+🔗 **Demo:** [nyxa-nft-marketplace.vercel.app](      https://vercel.com/roviors-projects/kurio-nft     )
 
 ![Captura de tela da Kurio](docs/img/preview.png)
 
