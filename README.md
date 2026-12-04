@@ -49,8 +49,8 @@ A arquitetura, os contratos REST e de eventos, o cache e a reconciliação estã
 Requisitos: Node.js 20 ou mais recente e npm.
 
 ```bash
-git clone https://github.com/joaobatis1a/nyxa.git
-cd nyxa
+git clone https://github.com/usuário/kurio.git
+cd kurio
 npm ci
 npm run dev
 ```
@@ -100,7 +100,7 @@ Cupons: `WELCOME10` (10%), `ETHER5` (5%) e `EXPIRED20` (expirado). Qualquer outr
 Formas de escolher o cenário:
 
 1. **Painel "Cenários"**, no canto inferior esquerdo (também na demo): escolha e clique em **Aplicar**.
-2. **URL:** `?scenario=<id>`, ex.: https://nyxa-nft-marketplace.vercel.app/?scenario=slow (fica salvo na aba).
+2. **URL:** `?scenario=<id>`, ex.: https://kurio-nft-marketplace.vercel.app/?scenario=slow (fica salvo na aba).
 3. **Build:** variável `VITE_MOCK_SCENARIO`.
 4. **Console:** `window.__mock.setScenario('<id>')`.
 
@@ -159,7 +159,7 @@ A minha parte foi definir os requisitos, revisar o código, rodar e depurar os t
 
 ## Créditos e atribuição
 
-Este projeto foi desenvolvido a partir do Nyxa NFT Marketplace, de autoria de João Batista Neto, utilizado como base para adaptações e personalizações.
+Este projeto foi desenvolvido a partir do Kurio NFT Marketplace, de autoria de João Batista Neto, utilizado como base para adaptações e personalizações.
 
 A versão Kurio contempla a adaptação da identidade visual e demais alterações realizadas para atender aos requisitos do desafio técnico.
 
