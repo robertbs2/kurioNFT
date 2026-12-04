@@ -13,7 +13,7 @@
 
 Marketplace de arte digital com catálogo, favoritos, carrinho, checkout e conta do colecionador. Preços e estoque mudam em tempo real pelo Socket.IO, e a compra continua correta mesmo com rede lenta, resposta perdida ou clique repetido.
 
-🔗 **Demo:** [nyxa-nft-marketplace.vercel.app](https://nyxa-nft-marketplace.vercel.app)
+🔗 **Demo:** [nyxa-nft-marketplace.vercel.app](           )
 
 ![Captura de tela da Kurio](docs/img/preview.png)
 
@@ -157,13 +157,13 @@ Usei IA (Claude) como apoio no desenvolvimento. Ela me ajudou principalmente com
 
 A minha parte foi definir os requisitos, revisar o código, rodar e depurar os testes e entender as decisões de arquitetura: a estratégia de cache, a idempotência dos pedidos, o tempo real com reconciliação e a camada de mocks.
 
-## Autor
+## Créditos e atribuição
 
-**João Batista Neto**
+Este projeto foi desenvolvido a partir do Nyxa NFT Marketplace, de autoria de João Batista Neto, utilizado como base para adaptações e personalizações.
 
-- GitHub: [@joaobatis1a](https://github.com/joaobatis1a)
-- LinkedIn: [joao-batista-silva-neto](https://linkedin.com/in/joao-batista-silva-neto)
-- E-mail: [profissionalba1is1a@gmail.com](mailto:profissionalba1is1a@gmail.com)
+A versão Kurio contempla a adaptação da identidade visual e demais alterações realizadas para atender aos requisitos do desafio técnico.
+
+O projeto original está licenciado sob a licença MIT. Consulte o arquivo `LICENSE` para os termos completos.
 
 ## Licença
 
